@@ -19,15 +19,15 @@
 
 <br/>
 
-<a href="https://share.google/clgJ3HRSmDKZD9zw8">
+<a href="https://share.google/6Kg959vIellvukkgl">
   <img src="https://img.shields.io/badge/📥_DOWNLOAD-264653?style=for-the-badge&logo=download&logoColor=white&labelColor=19303A" alt="Download" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/clgJ3HRSmDKZD9zw8">
+<a href="https://share.google/6Kg959vIellvukkgl">
   <img src="https://img.shields.io/badge/🚀_TRY_ONLINE-2A9D8F?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=1E7A70" alt="Try Online" height="45"/>
 </a>
 &nbsp;&nbsp;
-<a href="https://share.google/clgJ3HRSmDKZD9zw8">
+<a href="https://share.google/6Kg959vIellvukkgl">
   <img src="https://img.shields.io/badge/📚_DOCS-E9C46A?style=for-the-badge&logo=readthedocs&logoColor=black&labelColor=C2A255" alt="Docs" height="45"/>
 </a>
 
@@ -148,13 +148,13 @@ Found a number that gives wrong results? Want to add a new algorithm?
 
 <div align="center">
 
-<a href="https://share.google/clgJ3HRSmDKZD9zw8">
+<a href="https://share.google/6Kg959vIellvukkgl">
   <img src="https://img.shields.io/badge/💬_Join_Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/clgJ3HRSmDKZD9zw8">
+<a href="https://share.google/6Kg959vIellvukkgl">
   <img src="https://img.shields.io/badge/🐞_Report_Issue-264653?style=for-the-badge&logo=github&logoColor=white" height="35"/>
 </a>
-<a href="https://share.google/clgJ3HRSmDKZD9zw8">
+<a href="https://share.google/6Kg959vIellvukkgl">
   <img src="https://img.shields.io/badge/⭐_Star_Repo-E9C46A?style=for-the-badge&logo=github&logoColor=black" height="35"/>
 </a>
 
